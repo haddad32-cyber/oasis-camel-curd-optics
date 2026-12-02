@@ -1,0 +1,12 @@
+variant,ref,part,spec,qty,unit_usd_low,unit_usd_high,source
+bench,B01,Rigid base,300 x 200 x 12 mm on non-slip feet,1,,,Use available sealed sheet stock on a dry bench
+bench,B02,Cradle,100 x 80 x 6 mm with external cup retainer,1,,,Cut washable sheet stock or borrow suitable fixture
+bench,B03,Pivot and two stops,Low play hinge and adjustable stops 80 mm from axis with 2.8 mm travel,1,,,Bench hardware stock
+bench,B04,Sample cup,Clear food-contact straight sided cup 50 mm ID x 45 mm usable depth,1,,,One per aliquot from documented food-contact supply
+bench,B05,Camera and fixed stand,Timestamped video with locked exposure and focus; aim for 30 fps,1,,,Borrow phone or USB camera and clamp
+bench,B06,Diffuse light and mask,Continuous LED with diffuser and matte mask outside splash area,1,,,Borrow lamp and inspect flicker
+bench,B07,Fixed marker scale,Two horizontal marks measured 10 mm apart,1,,,Make and verify with calipers
+bench,B08,Measuring tools,Calipers ruler level timer and graduated measure,1,,,Borrow workshop and dairy tools
+dairy,D01,Temperature probes,Checked food-contact probes in vat and companion cup,2,,,Borrow dairy probes or two thermometers with common clock
+dairy,D02,Reference rheometer,Calibrated instrument with suitable non-slip geometry,1,,,Arrange partner laboratory access
+dairy,D03,Weighing and assay access,Checked balances plus component and moisture assays for each stream,1,,,Arrange partner dairy laboratory access

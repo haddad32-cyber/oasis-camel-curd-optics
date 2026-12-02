@@ -1,0 +1,52 @@
+--- a/public/data/products.json
++++ b/public/data/products.json
+@@ -70,6 +70,20 @@
+         "Phone study kit": "$15–35 + a phone",
+         "Contact sensor add-on": "$4–9"
+       }
++    },
++    {
++      "id": "camel-curd-optics",
++      "name": "Camel Curd Optics",
++      "subject": "Camel dairy · modeled optical lab",
++      "stage": "Prototype · dairy calibration pending",
++      "stageColor": "#e3a44d",
++      "summary": "A fixed camera watches the surface of a gently moved cup. Try a modeled clip or measure your own recording. Dairy trials will test whether the cup tracks firmness in the vat.",
++      "url": "/products/camel-curd-optics/",
++      "visual": "curdCup",
++      "facts": {
++        "Input": "Short video",
++        "Vat trials": "Pending"
++      }
+     }
+   ]
+ }
+--- a/public/assets/js/home.js
++++ b/public/assets/js/home.js
+@@ -7,6 +7,26 @@
+ const countEl = document.getElementById("product-count");
+ 
+ const visuals = {
++  // Schematic profile of the cup with its fixed frame marker.
++  curdCup(canvas) {
++    const ctx = canvas.getContext("2d");
++    return () => {
++      const w = canvas.width, h = canvas.height;
++      ctx.fillStyle = "#211d35";
++      ctx.fillRect(0, 0, w, h);
++      ctx.fillStyle = "#eee3c6";
++      ctx.fillRect(w * 0.32, h * 0.46, w * 0.36, h * 0.29);
++      ctx.strokeStyle = "#d3af76";
++      ctx.lineWidth = Math.max(2, w / 125);
++      ctx.beginPath();
++      ctx.moveTo(w * 0.32, h * 0.28);
++      ctx.lineTo(w * 0.32, h * 0.76);
++      ctx.lineTo(w * 0.68, h * 0.76);
++      ctx.lineTo(w * 0.68, h * 0.28);
++      ctx.stroke();
++      ctx.fillRect(w * 0.76, h * 0.45, w * 0.06, h * 0.025);
++    };
++  },
+   // 32×24 thermal frame of a pen: warm bodies drift, one group heats up.
+   thermal(canvas) {
+     const ctx = canvas.getContext("2d");

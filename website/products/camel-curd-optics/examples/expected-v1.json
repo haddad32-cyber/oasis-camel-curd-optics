@@ -1,0 +1,34 @@
+{
+  "provenance": "modeled browser runs; decoded frame count can vary by browser scheduling",
+  "results": [
+    {
+      "mode": "weak",
+      "frames": 100,
+      "peak_px": 12,
+      "peak_mm": 4.8,
+      "state": "Optical feature available",
+      "reasons": [],
+      "decision": "Cut recommendation withheld \u2014 no validated recipe-specific cup-to-vat calibration."
+    },
+    {
+      "mode": "firm",
+      "frames": 100,
+      "peak_px": 3,
+      "peak_mm": 1.2,
+      "state": "Optical feature available",
+      "reasons": [],
+      "decision": "Cut recommendation withheld \u2014 no validated recipe-specific cup-to-vat calibration."
+    },
+    {
+      "mode": "shake",
+      "frames": 100,
+      "peak_px": 0,
+      "peak_mm": 0,
+      "state": "Measurement unusable",
+      "reasons": [
+        "Fixed marker moved more than 2 analysis pixels"
+      ],
+      "decision": "Cut recommendation withheld \u2014 no validated recipe-specific cup-to-vat calibration."
+    }
+  ]
+}

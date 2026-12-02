@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "source": "SYNTHETIC demonstration",
+  "pair": "SYN-01",
+  "arms": {
+    "usual": {
+      "fresh_kg_per_100kg": 10.0,
+      "adjusted_kg_per_100kg": 10.0,
+      "labour_min": 15,
+      "moisture": 0.5,
+      "texture_N": 5,
+      "mass_unaccounted_kg": 0,
+      "protein_recovery_pct": 80.0,
+      "protein_retained_kg": 2.4,
+      "protein_unaccounted_kg": -2.999999999997449e-05,
+      "fat_recovery_pct": 68.57142857142857,
+      "fat_retained_kg": 2.4,
+      "fat_unaccounted_kg": 0.0002000000000006441,
+      "flags": []
+    },
+    "optical": {
+      "fresh_kg_per_100kg": 11.0,
+      "adjusted_kg_per_100kg": 9.46,
+      "labour_min": 19,
+      "moisture": 0.57,
+      "texture_N": 3.6,
+      "mass_unaccounted_kg": 0,
+      "protein_recovery_pct": 73.33333333333334,
+      "protein_retained_kg": 2.2,
+      "protein_unaccounted_kg": -0.00011000000000016552,
+      "fat_recovery_pct": 62.857142857142854,
+      "fat_retained_kg": 2.2,
+      "fat_unaccounted_kg": -0.0002899999999996794,
+      "flags": [
+        "Moisture missing or outside range",
+        "Texture missing or outside range"
+      ]
+    }
+  },
+  "optical_minus_usual": {
+    "fresh_kg_per_100kg": 1.0,
+    "adjusted_kg_per_100kg": -0.5399999999999991,
+    "protein_recovery_pct": -6.666666666666657,
+    "fat_recovery_pct": -5.714285714285715,
+    "labour_min": 4
+  },
+  "recommendation": "Withheld",
+  "reason": "One pair cannot establish repeatable benefit. Inspect quality and balance flags."
+}

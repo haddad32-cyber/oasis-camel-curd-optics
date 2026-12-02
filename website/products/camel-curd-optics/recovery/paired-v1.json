@@ -1,0 +1,53 @@
+{
+  "source": "SYNTHETIC demonstration",
+  "pair": "SYN-01",
+  "limits": {
+    "target_moisture": 0.5,
+    "moisture_tolerance": 0.02,
+    "texture_N": [
+      4,
+      6
+    ],
+    "closure_fraction": 0.03
+  },
+  "usual": {
+    "milk": {
+      "kg": 100,
+      "protein": 0.03,
+      "fat": 0.035
+    },
+    "cheese": {
+      "kg": 10,
+      "protein": 0.24,
+      "fat": 0.24,
+      "moisture": 0.5
+    },
+    "whey": {
+      "kg": 90,
+      "protein": 0.006667,
+      "fat": 0.01222
+    },
+    "texture_N": 5,
+    "labour_min": 15
+  },
+  "optical": {
+    "milk": {
+      "kg": 100,
+      "protein": 0.03,
+      "fat": 0.035
+    },
+    "cheese": {
+      "kg": 11,
+      "protein": 0.2,
+      "fat": 0.2,
+      "moisture": 0.57
+    },
+    "whey": {
+      "kg": 89,
+      "protein": 0.00899,
+      "fat": 0.01461
+    },
+    "texture_N": 3.6,
+    "labour_min": 19
+  }
+}

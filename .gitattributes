@@ -1,0 +1,6 @@
+* text=auto
+integration/*.patch -text
+*.mp4 binary
+*.png binary
+*.zip binary
+*.ttf binary
