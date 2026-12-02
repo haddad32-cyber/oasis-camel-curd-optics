@@ -1,6 +1,6 @@
 # Camel Curd Optics
 
-An offline Oasis Agritech research prototype for testing whether a small, gently tilted side sample can help a cheesemaker decide when to cut camel-milk curd. Release 0.1.0 includes a video viewer, dimensioned bench kit, trial protocol and a component-recovery calculator. The three videos are modeled. Hardware repeatability, predictive accuracy and saleable yield have yet to be measured.
+An offline Oasis Agritech research prototype for testing whether a small, gently tilted side sample can help a cheesemaker decide when to cut camel-milk curd. Release 0.1.1 includes a video viewer, dimensioned bench kit, trial protocol and a component-recovery calculator. The three videos are modeled. Hardware repeatability, predictive accuracy and saleable yield have yet to be measured.
 
 ## Start the lab
 
@@ -56,3 +56,5 @@ The app has no JavaScript package installation or remote runtime dependency. To 
 All sample videos, reference readings and economic fixtures were generated for this project. No external dataset, partner record, private Drive content or article figure is bundled. Font files come from the [Google Fonts repository](https://github.com/google/fonts) under the SIL Open Font License; the corresponding notices are in the product's fonts folder. The papers and manufacturer material are linked in the [research protocol](website/products/camel-curd-optics/kit/trial.html).
 
 Project repository: [oasis-camel-curd-optics](https://github.com/haddad32-cyber/oasis-camel-curd-optics). The [Oasis product page](https://oasisagritech.org/products/camel-curd-optics/) uses the relative route `/products/camel-curd-optics/`. The integration packet records the pre-publication audit and reproducible coexistence checks.
+
+The product, bench kit and recovery example use the Oasis Hatch visual system. Fonts, drawings and branding assets are bundled for offline use.

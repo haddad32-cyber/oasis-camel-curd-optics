@@ -1,6 +1,6 @@
 /* Shared browser and Node measurement functions. Coordinates use a 320 × 180 raster. */
 const Optics = (() => {
-  const version = '0.1.0';
+  const version = '0.1.1';
   function edge(frame, cx, cy, halfWidth, halfHeight) {
     const {data, width, height} = frame;
     const left = Math.round(cx*width)-halfWidth, mid = Math.round(cy*height);

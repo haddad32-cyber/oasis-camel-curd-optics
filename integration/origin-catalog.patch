@@ -23,29 +23,13 @@
  }
 --- a/public/assets/js/home.js
 +++ b/public/assets/js/home.js
-@@ -7,6 +7,26 @@
+@@ -7,6 +7,10 @@
  const countEl = document.getElementById("product-count");
  
  const visuals = {
-+  // Schematic profile of the cup with its fixed frame marker.
 +  curdCup(canvas) {
-+    const ctx = canvas.getContext("2d");
-+    return () => {
-+      const w = canvas.width, h = canvas.height;
-+      ctx.fillStyle = "#211d35";
-+      ctx.fillRect(0, 0, w, h);
-+      ctx.fillStyle = "#eee3c6";
-+      ctx.fillRect(w * 0.32, h * 0.46, w * 0.36, h * 0.29);
-+      ctx.strokeStyle = "#d3af76";
-+      ctx.lineWidth = Math.max(2, w / 125);
-+      ctx.beginPath();
-+      ctx.moveTo(w * 0.32, h * 0.28);
-+      ctx.lineTo(w * 0.32, h * 0.76);
-+      ctx.lineTo(w * 0.68, h * 0.76);
-+      ctx.lineTo(w * 0.68, h * 0.28);
-+      ctx.stroke();
-+      ctx.fillRect(w * 0.76, h * 0.45, w * 0.06, h * 0.025);
-+    };
++    canvas.style.background = 'center / contain no-repeat url("/products/camel-curd-optics/camel-cup.svg")';
++    return () => {};
 +  },
    // 32×24 thermal frame of a pen: warm bodies drift, one group heats up.
    thermal(canvas) {

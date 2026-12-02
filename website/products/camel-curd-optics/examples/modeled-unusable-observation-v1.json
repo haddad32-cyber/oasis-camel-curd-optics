@@ -1,6 +1,6 @@
 {
   "software": "Camel Curd Optics",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "source": "modeled-weak-v1.mp4",
   "modeled": true,
   "provenance": "Modeled demonstration",
@@ -40,7 +40,7 @@
   ],
   "reference_provenance": "modeled",
   "optical_result": {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "rows": [
       {
         "t": 0,
