@@ -55,6 +55,6 @@ The app has no JavaScript package installation or remote runtime dependency. To 
 
 All sample videos, reference readings and economic fixtures were generated for this project. No external dataset, partner record, private Drive content or article figure is bundled. Font files come from the [Google Fonts repository](https://github.com/google/fonts) under the SIL Open Font License; the corresponding notices are in the product's fonts folder. The papers and manufacturer material are linked in the [research protocol](website/products/camel-curd-optics/kit/trial.html).
 
-Project repository: [oasis-camel-curd-optics](https://github.com/haddad32-cyber/oasis-camel-curd-optics). The [Oasis product page](https://oasisagritech.org/products/camel-curd-optics/) uses the relative route `/products/camel-curd-optics/`. The integration packet records the pre-publication audit and reproducible coexistence checks.
+Project repository: [oasis-camel-curd-optics](https://github.com/oasisagritech/oasis-camel-curd-optics). The [Oasis product page](https://oasisagritech.org/products/camel-curd-optics/) uses the relative route `/products/camel-curd-optics/`. The integration packet records the pre-publication audit and reproducible coexistence checks.
 
 The product, bench kit and recovery example use the Oasis Hatch visual system. Fonts, drawings and branding assets are bundled for offline use.
