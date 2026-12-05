@@ -7,6 +7,12 @@ bench,B05,Camera and fixed stand,Timestamped video with locked exposure and focu
 bench,B06,Diffuse light and mask,Continuous LED with diffuser and matte mask outside splash area,1,,,Borrow lamp and inspect flicker
 bench,B07,Fixed marker scale,Two horizontal marks measured 10 mm apart,1,,,Make and verify with calipers
 bench,B08,Measuring tools,Calipers ruler level timer and graduated measure,1,,,Borrow workshop and dairy tools
+bench,B09,Pendulum bearings (revision 2 option),608-2RS 8 x 22 x 7 mm,2,,,Local hardware shop; price unverified
+bench,B10,Pivot axle (revision 2 option),M8 bolt 80-120 mm with 2 locknuts and 4 washers,1,,,Local hardware shop
+bench,B11,Cocking pin (revision 2 option),M4 x 40 mm pin with pull ring; holes at 12 and 15 degrees,1,,,Local hardware shop
+bench,B12,Counterweight (revision 2 option),about 200 g steel M12 washers or nuts on an M12 bolt,1,,,Local hardware shop
+bench,B13,Level-stop pad (revision 2 option),Shore 20A silicone or neoprene 20 x 20 x 4 mm,1,,,Local supplier; glue with cyanoacrylate or epoxy
+bench,B14,Printed cradle parts (revision 2 option),Cradle arm stanchion stop post and marker post; PETG or PLA+; CAD drafted not printed,1,,,hardware/openscad/pendulum_cradle.scad
 dairy,D01,Temperature probes,Checked food-contact probes in vat and companion cup,2,,,Borrow dairy probes or two thermometers with common clock
 dairy,D02,Reference rheometer,Calibrated instrument with suitable non-slip geometry,1,,,Arrange partner laboratory access
 dairy,D03,Weighing and assay access,Checked balances plus component and moisture assays for each stream,1,,,Arrange partner dairy laboratory access

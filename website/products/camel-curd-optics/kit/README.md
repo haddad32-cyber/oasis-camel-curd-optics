@@ -9,3 +9,4 @@ Revision 1 is a proposed research fixture. Start with the [illustrated assembly 
 
 The specified 2.8 mm stop rise at 80 mm radius is an engineering starting point. No physical instrument, field calibration or purchase price has been verified.
 
+**Revision 2 option (proposed, untested).** A single-axis pendulum cradle with a soft level stop can replace the hand-lifted stop so each run delivers the same step. Design notes, the extra parts and a 10-minute water-and-gel repeatability test are in the [pendulum cradle spec](https://github.com/oasisagritech/oasis-camel-curd-optics/blob/main/docs/PENDULUM_CRADLE_SPEC_AND_TEST_PROTOCOL.md). The CAD (`hardware/openscad/pendulum_cradle.scad`) is drafted only: it has not been rendered, printed or tested.
