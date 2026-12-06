@@ -22,3 +22,16 @@ keywords:
 - open-hardware
 - egypt
 doi: 10.5281/zenodo.24847309
+references:
+- type: report
+  title: 'Camel Curd Optics: a pendulum-cradle optical rig for testing whether the settling response of
+    a small curd sample can inform cutting time in camel-milk cheesemaking'
+  authors:
+  - given-names: Hicham
+    family-names: Haddad
+    affiliation: Oasis Agritech
+    orcid: https://orcid.org/0009-0006-3958-1190
+  year: 2026
+  doi: 10.5281/zenodo.24877882
+  publisher:
+    name: Zenodo
